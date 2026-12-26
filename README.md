@@ -20,7 +20,7 @@
 
 <br/>
 
-<a href="https://github.com/arafstudio/lyrically/releases/tag/V1.0.4-Universal"><img src="https://img.shields.io/badge/Available%20on-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Available on Android" /></a>
+<a href="https://github.com/arafstudio/lyrically/releases/tag/V1.0.6-Universal"><img src="https://img.shields.io/badge/Available%20on-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Available on Android" /></a>
 <a href="https://github.com/arafstudio/lyrically/releases/tag/V1.0.4-Universal"><img src="https://img.shields.io/badge/Now%20on-Android%20TV-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white&labelColor=111827" alt="Android TV" /></a>
 <a href="https://arafstudio.pages.dev"><img src="https://img.shields.io/badge/Made%20by-Araf%20Studio-E11D48?style=for-the-badge&labelColor=111827" alt="Araf Studio" /></a>
 
@@ -34,7 +34,7 @@
 <br/>
 
 <div align="center">
-<img src="https://i.postimg.cc/RZS0k86W/Lyrically-Promo.png" alt="Lyrically" width="100%" />
+<img src="https://i.postimg.cc/xjBS5p5G/Bit-Chord-promo.png" alt="Lyrically" width="100%" />
 </div>
 
 <br/>
@@ -99,12 +99,12 @@ Most players show lyrics as a static block of text. **Lyrically** treats them as
 
 <div align="center">
 
-<a href="https://github.com/arafstudio/lyrically/releases/download/V1.0.4-Universal/LyricallyRelease-1.0.4.apk"><img src="https://img.shields.io/badge/Download-Android%20v1.0.4-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Download Android" /></a>
+<a href="https://github.com/arafstudio/lyrically/releases/download/V1.0.6-Universal/Lyrically1.0.6-Release.apk"><img src="https://img.shields.io/badge/Download-Android%20v1.0.6-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Download Android" /></a>
 <a href="https://github.com/arafstudio/lyrically/releases/download/V1.0.4-Universal/LyricallyTV.Release-1.0.2.apk"><img src="https://img.shields.io/badge/Download-Android%20TV%20v1.0.2-0A84FF?style=for-the-badge&logo=androidtv&logoColor=white&labelColor=111827" alt="Download Android TV" /></a>
 
 <br/>
 
-Grab the latest signed APK from the [Releases](https://github.com/arafstudio/lyrically/releases/tag/V1.0.4-Universal) page.
+Grab the latest signed APK from the [Releases](https://github.com/arafstudio/lyrically/releases/tag/V1.0.6-Universal) page.
 Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
 <sub>Requires Android 7.0 or newer (min SDK 24).</sub>
